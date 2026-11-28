@@ -58,7 +58,7 @@ int main (int argc, char *argv[]) {
             if (i == n - 1) n2 = limit;
             else n2 = (i + 1) * tros;
             if (pipe(fd[i]) < 0) {
-                printf("Error al pipe\n");
+                printf("Error a la pipe\n");
                 exit(1);
             }
             int pid = fork();
